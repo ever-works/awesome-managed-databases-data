@@ -1,31 +1,14 @@
-name: ReviveDB
-description: ReviveDB keeps recovery points of Supabase databases and Auth,
-  Storage files, Edge Functions, and supported project configuration. It only
-  marks a backup ready once the database has been restored and compared. The
-  free plan covers one project with weekly backups and three recovery points.
-source_url: https://revivedb.com
-category: Free Tiers
+name: "ReviveDB"
+description: "Automatic backups for managed Postgres on Neon, Railway, Render and Prisma, and for whole Supabase projects: data, user accounts, files and Edge Functions. Every database backup is restored as a test. Free plan for one personal project, paid plans for more projects and daily backups."
+source_url: "https://revivedb.dev/"
+category: "Free Tiers"
 tags:
-  - backup
-  - supabase
-  - recovery
-  - free-plan
+  - "backup"
+  - "postgresql"
+  - "supabase"
+  - "recovery"
+  - "free-plan"
 featured: false
-markdown: |-
-  ## Overview
-
-  ReviveDB is a recovery point service for Supabase applications.
-
-  ## Features
-
-  - Recovery points for database, Auth, Storage files, Edge Functions
-  - Supported project configuration backup
-  - Backup verified only after restore and comparison
-  - Weekly backups on free plan
-  - Three recovery points on free plan
-
-  ## Pricing
-
-  Free plan covers one project with weekly backups and three recovery points.
-brand: ReviveDB
-updated_at: 2026-11-22 05:22
+icon_url: "https://icons.duckduckgo.com/ip3/revivedb.dev.ico"
+markdown: "## Overview\n\nReviveDB backs up managed Postgres databases and Supabase projects and keeps the copies outside the provider. Each database backup is restored into a clean database and compared with the source.\n\n## Features\n\n- Postgres 14 to 18 on Neon, Railway, Render and Prisma, or any server that accepts a connection string\n- For Supabase: database, Auth users, Storage files and Edge Functions\n- Connects with a read-only user (Prisma Postgres has none, so it takes a connection string of its own there)\n- Restore into a database you choose, or download the pg_dump file\n- General Supabase project settings and secret values are not copied\n\n## Pricing\n\n- Free: one personal, non-commercial project, up to 1 GB, weekly backups, 4 kept\n- Pro: 15 EUR a month for 3 projects and 20 GB, daily backups, 50 kept\n- Team: 39 EUR a month for 10 projects and 100 GB, daily backups, 100 kept, hourly backups as a paid add-on\n\n## Links\n\n- Website: <https://revivedb.dev/>\n- Postgres backups: <https://revivedb.dev/postgres-backup>\n- Pricing: <https://revivedb.dev/pricing>\n"
+updated_at: "2026-12-30 08:13"
